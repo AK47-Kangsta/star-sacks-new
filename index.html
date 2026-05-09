@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Star Sacks</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      scroll-behavior: smooth;
+      color: white;
+    }
+
+    section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero {
+      background: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+      position: relative;
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      font-size: 64px;
+      margin: 10px 0;
+      letter-spacing: 3px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 300;
+      letter-spacing: 4px;
+    }
+
+    .info {
+      background: linear-gradient(135deg, navy, #001f3f, gold);
+      flex-direction: column;
+    }
+
+    .products {
+      background: white;
+      color: black;
+      flex-direction: column;
+    }
+
+    .product-box {
+      border: 2px dashed #aaa;
+      width: 300px;
+      height: 200px;
+      margin: 10px auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .faq {
+      background: #111;
+      flex-direction: column;
+    }
+
+    .contact {
+      background: gold;
+      color: black;
+      flex-direction: column;
+    }
+
+    .card {
+      max-width: 700px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0;
+    }
+
+    button {
+      padding: 12px 20px;
+      border: none;
+      background: black;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h2>HOMEMADE FOOTBAGS</h2>
+    <h1>STAR SACKS</h1>
+  </div>
+</section>
+
+<!-- INFO -->
+<section class="info">
+  <div class="card">
+    <h2>ABOUT OUR BAGS</h2>
+    <p>
+      Our footbags are hand sewn and fully customizable.  
+      Customers can choose the weight and filling type depending on their style of play.
+    </p>
+    <p>
+      Fillings include rice, sand, and sand + metal blends for different control styles.
+    </p>
+  </div>
+</section>
+
+<!-- PRODUCT 1 -->
+<section class="products">
+  <h2>Basic One Color Sack - $10</h2>
+  <div class="product-box">
+    INSERT IMAGE HERE
+  </div>
+  <p>Custom weight and filling options available.</p>
+</section>
+
+<!-- PRODUCT 2 -->
+<section class="products" style="background:#0b0b2b; color:white;">
+  <h2>Pattern Bag - $15</h2>
+  <div class="product-box">
+    INSERT IMAGE HERE
+  </div>
+  <p>Choose custom panel patterns and designs.</p>
+</section>
+
+<!-- PRODUCT 3 -->
+<section class="products">
+  <h2>Custom Drawn Sack - $20</h2>
+  <div class="product-box">
+    INSERT IMAGE HERE
+  </div>
+
+  <p>Send your own design and we will hand draw it.</p>
+
+  <input placeholder="Name" />
+  <input placeholder="Email" />
+  <textarea placeholder="Describe your design"></textarea>
+
+  <p>Upload images is handled through your form link below.</p>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="card">
+    <h2>FAQ</h2>
+
+    <p><b>What do fillings do?</b><br>
+    Rice = better for kicking. Sand = better for stalls. Sand + metal = best stalls.</p>
+
+    <p><b>What does weight change?</b><br>
+    Light = easier for beginners. Heavy = better control and stalls.</p>
+
+    <p><b>What material is used?</b><br>
+    Currently cotton.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+  <div class="card">
+    <h2>Contact Information</h2>
+    <p>Put your Google Forms link below:</p>
+
+    <a href="YOUR_GOOGLE_FORM_LINK_HERE" target="_blank">
+      <button>Order / Contact Form</button>
+    </a>
+  </div>
+</section>
+
+</body>
+</html>
